@@ -204,6 +204,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 
 ### Design UX
 - [brand-guardian](./plugins/brand-guardian)
+- [feega](https://github.com/andreabuttarelli/feega/tree/main/plugins/feega) - Set up a web project for visual editing, start the Feega editor, and write markup that edits back into your source as a normal diff.
 - [joker](./plugins/joker)
 - [journey-mapper](./plugins/journey-mapper)
 - [mobile-ux-optimizer](./plugins/mobile-ux-optimizer)
